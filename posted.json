@@ -1312,5 +1312,19 @@
       "video_id": "1033995753119390",
       "status": "ready"
     }
+  },
+  "1000047975": {
+    "title": "",
+    "cmedia": "20647530",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-04_.mp4",
+    "date": "2026-12-04 16:23:36.053471",
+    "instagram": {
+      "media_id": "18646222078014556",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "2643149979538870",
+      "status": "ready"
+    }
   }
 }
