@@ -1,4 +1,5 @@
 """Description TikTok, dans l'esprit des chaînes de bandes-annonces (AlloCiné, etc.)."""
+import datetime as dt
 import re
 import unicodedata
 
@@ -30,7 +31,9 @@ def build(info, handle=None):
     v = info.get("version")
     lines = [f"🎬 {info['title']} – Bande-annonce{' ' + v if v else ''}"]
     if info.get("release_date_fr"):
-        lines.append(f"📅 Au cinéma le {info['release_date_fr']}")
+        out = info.get("release_date") and dt.date.fromisoformat(info["release_date"]) <= dt.date.today()
+        lines.append(f"📅 Au cinéma depuis le {info['release_date_fr']}" if out
+                     else f"📅 Au cinéma le {info['release_date_fr']}")
     lines.append("")
     if info.get("synopsis"):
         lines += [short_synopsis(info["synopsis"]), ""]

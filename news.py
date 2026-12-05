@@ -16,6 +16,7 @@ ROOT = Path(__file__).parent
 STATE = ROOT / "posted.json"
 SEEN = ROOT / "seen.json"      # bandes-annonces déjà examinées (AlloCiné : cmedia, YouTube : « yt:<id> »)
 CONFIG = ROOT / "config.json"
+REDO = ROOT / "redo.json"      # films à republier (vidéo ratée) : un par créneau, l'ancienne est supprimée
 
 
 def load(path, default):
@@ -81,10 +82,13 @@ def main():
     SEEN.write_text(json.dumps(sorted(seen)))
     for t, info in news:
         print(f"▶ Nouveauté : {info['title']} — {t['label']} ({t.get('channel', 'AlloCiné')})")
-    go = bool(news) and not too_soon(cfg, posted)
-    if news and not go:
+    redo = load(REDO, [])
+    if redo and not news:
+        print(f"▶ {len(redo)} vidéo(s) à refaire : {', '.join(posted.get(c, {}).get('title', c) for c in redo)}")
+    go = bool(news or redo) and not too_soon(cfg, posted)
+    if (news or redo) and not go:
         print(f"  publication précédente il y a moins de {cfg.get('min_gap_minutes', 30)} min : au prochain passage")
-    if not news:
+    if not news and not redo:
         print("Rien de nouveau.")
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as fh:

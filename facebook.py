@@ -84,3 +84,10 @@ def post_reel(video_path, caption, cover=None, page_id=None, token=None):
     if status.get("video_status") == "error":
         raise RuntimeError(f"Facebook a refusé la vidéo : {status}")
     return {"video_id": video_id, "status": status.get("video_status", "processing")}
+
+
+def delete_video(video_id, token=None):
+    """Supprime une ancienne vidéo de la Page (ex. publiée sans titre). True si c'est fait."""
+    token = token or os.environ["FACEBOOK_PAGE_TOKEN"]
+    r = requests.delete(f"{GRAPH}/{video_id}", timeout=30, params={"access_token": token})
+    return r.ok and r.json().get("success", True)

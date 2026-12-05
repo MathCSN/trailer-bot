@@ -26,7 +26,7 @@ import render
 import theme
 
 ROOT = Path(__file__).parent
-STATE, SEEN, CONFIG, load = newsmod.STATE, newsmod.SEEN, newsmod.CONFIG, newsmod.load
+STATE, SEEN, CONFIG, REDO, load = newsmod.STATE, newsmod.SEEN, newsmod.CONFIG, newsmod.REDO, newsmod.load
 
 
 def slug(s):
@@ -95,6 +95,30 @@ def due_now(cfg, posted, remaining, now=None):
     if last is None or (now - last).total_seconds() / 3600 >= interval - 1:
         return True, f"{remaining} film(s) restant(s), un toutes les {interval:.1f} h"
     return False, f"prochain film dans {interval - (now - last).total_seconds() / 3600:.1f} h ({remaining} restant(s))"
+
+
+def redo_job(cfilm, posted):
+    """Film à refaire : même bande-annonce qu'avant si elle est encore en ligne, sinon la meilleure."""
+    trailers = allocine.film_trailers(cfilm)
+    old = posted.get(cfilm, {}).get("cmedia")
+    t = next((t for t in trailers if t["cmedia"] == old), None) or allocine.pick_trailer(trailers)
+    if not t:
+        raise RuntimeError("plus aucune bande-annonce sur AlloCiné")
+    return {**t, "redo": True}, allocine.film(cfilm)
+
+
+def replace_old(old, entry):
+    """Supprime l'ancienne publication ratée une fois la nouvelle en ligne (réseau par réseau)."""
+    done = {}
+    fb_old = (old.get("facebook") or {}).get("video_id")
+    if fb_old and (entry.get("facebook") or {}).get("video_id"):
+        import facebook
+        done["facebook"] = "supprimée" if facebook.delete_video(fb_old) else f"à supprimer à la main ({fb_old})"
+    ig_old = (old.get("instagram") or {}).get("media_id")
+    if ig_old and (entry.get("instagram") or {}).get("media_id"):
+        import instagram
+        done["instagram"] = "supprimée" if instagram.delete_media(ig_old) else f"à supprimer à la main ({ig_old})"
+    return done
 
 
 def make(trailer, info, cfg, preview=False):
@@ -204,12 +228,22 @@ def main():
             seen.update(t["cmedia"] for t in allocine.recent_trailers())
             news = []
         SEEN.write_text(json.dumps(sorted(seen)))
-        if news and newsmod.too_soon(cfg, posted) and not a.force:
-            print("▶ Nouveauté en attente : publication précédente trop récente")
+        redo = load(REDO, [])
+        if (news or redo) and newsmod.too_soon(cfg, posted) and not a.force:
+            print("▶ Nouveauté / vidéo à refaire en attente : publication précédente trop récente")
             return
         if news:
             print(f"▶ Nouveauté : {news[0][1]['title']} (sortie le {news[0][1]['release_date_fr']})")
             jobs = news
+        elif redo:  # vidéo ratée à republier (une par créneau, l'ancienne est ensuite supprimée)
+            cfilm = redo[0]
+            try:
+                jobs = [redo_job(cfilm, posted)]
+                print(f"▶ On refait : {jobs[0][1]['title']} ({len(redo) - 1} autre(s) ensuite)")
+            except Exception as e:
+                print(f"  ⚠ impossible de refaire {cfilm} : {e}")
+                REDO.write_text(json.dumps(redo[1:]))
+                return
         elif a.news:
             print("Rien de nouveau.")
             return
@@ -237,6 +271,8 @@ def main():
             if a.publish:
                 seen.add(t["cmedia"])
                 SEEN.write_text(json.dumps(sorted(seen)))
+                if t.get("redo"):
+                    REDO.write_text(json.dumps([c for c in load(REDO, []) if c != info["cfilm"]]))
             continue
         done += 1
         entry = {"title": info["title"], "cmedia": t["cmedia"], "file": str(out), "date": str(dt.datetime.now())}
@@ -257,6 +293,10 @@ def main():
                 except Exception as e:
                     entry["facebook"] = {"error": str(e)}
                 print("  Facebook :", entry["facebook"])
+            if t.get("redo"):
+                entry["replaced"] = replace_old(posted.get(info["cfilm"], {}), entry)
+                print("  Ancienne version :", entry["replaced"])
+                REDO.write_text(json.dumps([c for c in load(REDO, []) if c != info["cfilm"]]))
             posted[info["cfilm"]] = entry
             STATE.write_text(json.dumps(posted, ensure_ascii=False, indent=2))
             seen.add(t["cmedia"])

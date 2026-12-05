@@ -89,6 +89,17 @@ def _create_and_publish(user_id, me, video_url, caption, token, publish, cover_u
     return {"media_id": p.json()["id"], "username": me.get("username")}
 
 
+def delete_media(media_id, token=None):
+    """Essaie de supprimer un ancien Reel. Meta ne le permet officiellement qu'avec la connexion « Facebook
+    Login » : avec notre connexion Instagram, ça échoue sûrement → il faut alors le supprimer dans l'appli."""
+    token = token or os.environ["INSTAGRAM_TOKEN"]
+    try:
+        r = requests.delete(f"{GRAPH}/{media_id}", timeout=30, params={"access_token": token})
+        return r.ok and r.json().get("success", True)
+    except (requests.RequestException, ValueError):
+        return False
+
+
 def host_files(paths):
     """Met les fichiers dans une release GitHub publique le temps qu'Instagram les récupère."""
     repo = os.environ.get("GITHUB_REPOSITORY")
