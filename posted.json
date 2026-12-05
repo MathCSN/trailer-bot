@@ -1342,15 +1342,19 @@
   "1000047975": {
     "title": "Eetha",
     "cmedia": "20647530",
-    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-04_.mp4",
-    "date": "2026-12-04 16:23:36.053471",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-05_eetha.mp4",
+    "date": "2026-12-05 15:51:57.695208",
     "instagram": {
-      "media_id": "18646222078014556",
+      "media_id": "17959539654314863",
       "username": "onva.voirquoi"
     },
     "facebook": {
-      "video_id": "2643149979538870",
+      "video_id": "1032483062487321",
       "status": "ready"
+    },
+    "replaced": {
+      "facebook": "à supprimer à la main (2643149979538870)",
+      "instagram": "à supprimer à la main (18646222078014556)"
     }
   },
   "1000018371": {
