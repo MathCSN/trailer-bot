@@ -1,0 +1,23 @@
+# GitHub ne respecte pas les horaires « schedule » (la veille « toutes les 15 min » tournait ~3 fois par
+# jour). Cette minuterie tourne ~5 h 40, lance la veille toutes les 15 min et le planning toutes les 2 h,
+# puis se relance elle-même. La planification horaire ci-dessous ne sert qu'à la redémarrer si la chaîne casse.
+name: minuterie
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch: {}
+permissions:
+  actions: write
+  contents: read
+concurrency:            # une seule minuterie à la fois (les suivantes attendent leur tour)
+  group: minuterie
+  cancel-in-progress: false
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 minuterie.py
+        env:
+          GH_TOKEN: ${{ github.token }}

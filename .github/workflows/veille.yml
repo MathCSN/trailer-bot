@@ -1,11 +1,9 @@
-# Toutes les 15 min : regarde si une nouvelle bande-annonce vient de sortir (chaînes YouTube officielles
+# Toutes les 15 min (lancée par la « minuterie ») : regarde si une nouvelle bande-annonce vient de sortir (chaînes YouTube officielles
 # des distributeurs + AlloCiné) et la publie aussitôt. Vérification légère : le montage ne s'installe
 # que s'il y a vraiment une nouveauté.
 name: veille des nouvelles bandes-annonces
 on:
-  schedule:
-    - cron: "*/15 * * * *"
-  workflow_dispatch: {}
+  workflow_dispatch: {}   # lancée toutes les 15 min par minuterie.yml (les horaires GitHub ne sont pas fiables)
 permissions:
   contents: write
   issues: write
@@ -48,6 +46,7 @@ jobs:
         with: { name: videos, path: output/ }
       - if: steps.check.outputs.go == '1'
         name: vidéo à publier
+        continue-on-error: true   # la notification ne doit jamais empêcher d'enregistrer posted.json
         env: { GH_TOKEN: "${{ github.token }}" }
         run: python notify.py
       - name: mémorise ce qui a été vu / publié

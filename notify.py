@@ -26,6 +26,8 @@ def announce(video):
     caption = caption_file.read_text() if caption_file.exists() else ""
     title = (caption.splitlines() or [video.stem])[0].removeprefix("🎬 ")
     tag = f"video-{video.stem}"
+    if gh("release", "view", tag, check=False):  # nom déjà pris (ex. même film refait le même jour)
+        tag += dt.datetime.now().strftime("-%H%M%S")
     gh("release", "create", tag, str(video), "--title", f"🎬 {title}",
        "--notes", "Vidéo prête à publier. Description dans le ticket correspondant.")
     url = f"https://github.com/{REPO}/releases/download/{tag}/{video.name}"

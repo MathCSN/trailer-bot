@@ -1,11 +1,15 @@
-# Toutes les 2 h, vérifie s'il faut publier une bande-annonce d'un film du mercredi qui vient :
+# Toutes les 2 h (lancé par la « minuterie »), vérifie s'il faut publier une bande-annonce d'un film du mercredi qui vient :
 # les films sont étalés du jeudi au mardi soir (Instagram + Facebook, TikTok à la main).
 name: bande-annonce du jour
 on:
-  schedule:
-    # toutes les 2 h de 8h à 22h, heure de Paris en hiver (7h-21h UTC ; en été ce sera 9h-23h)
-    - cron: "0 7-21/2 * * *"
-  workflow_dispatch: {}      # bouton "Run workflow" pour lancer à la main
+  # toutes les 2 h de 8h à 22h, heure de Paris en hiver (7h-21h UTC), lancé par minuterie.yml :
+  # les horaires « schedule » de GitHub ne sont pas fiables (2-3 lancements par jour au lieu de 8)
+  workflow_dispatch:         # bouton "Run workflow" pour lancer à la main
+    inputs:
+      force:
+        description: "Publier tout de suite, sans attendre le planning"
+        type: boolean
+        default: true
 permissions:
   contents: write
   issues: write
@@ -26,8 +30,8 @@ jobs:
         with: { deno-version: v2.x }
       - uses: actions/cache@v4
         with: { path: ~/.rembg, key: rembg-models }
-      # lancement à la main (« Run workflow ») = publication immédiate, sans attendre le planning
-      - run: python main.py --latest 1 --publish ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+      # lancement à la main (« Run workflow ») = publication immédiate ; la minuterie, elle, respecte le planning
+      - run: python main.py --latest 1 --publish ${{ inputs.force && '--force' || '' }}
         env:
           YOUTUBE_COOKIES: ${{ secrets.YOUTUBE_COOKIES }}
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
@@ -40,9 +44,11 @@ jobs:
         with: { name: videos, path: output/ }
       # Te prévient (notification GitHub + e-mail) avec le lien de la vidéo et la description à copier
       - name: vidéo à publier
+        continue-on-error: true   # la notification ne doit jamais empêcher d'enregistrer posted.json
         env: { GH_TOKEN: "${{ github.token }}" }
         run: python notify.py
       - name: mémorise les films déjà publiés
+        if: always()
         run: |
           git config user.name "trailer-bot" && git config user.email "bot@users.noreply.github.com"
           git add posted.json seen.json redo.json assets/logos
