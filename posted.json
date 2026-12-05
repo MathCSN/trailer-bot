@@ -1288,15 +1288,19 @@
   "312651": {
     "title": "Violent Night 2",
     "cmedia": "20641795",
-    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-01_.mp4",
-    "date": "2026-12-01 09:52:41.921195",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-05_violent-night-2.mp4",
+    "date": "2026-12-05 13:38:41.360900",
     "instagram": {
-      "media_id": "18446180371197050",
+      "media_id": "17996114619115783",
       "username": "onva.voirquoi"
     },
     "facebook": {
-      "video_id": "1500871751975622",
+      "video_id": "1135780052415574",
       "status": "ready"
+    },
+    "replaced": {
+      "facebook": "à supprimer à la main (1500871751975622)",
+      "instagram": "à supprimer à la main (18446180371197050)"
     }
   },
   "327394": {
