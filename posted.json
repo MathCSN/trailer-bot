@@ -1234,15 +1234,19 @@
   "1000038378": {
     "title": "Claude",
     "cmedia": "20646280",
-    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-11-28_.mp4",
-    "date": "2026-11-28 01:53:31.050963",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-05_claude.mp4",
+    "date": "2026-12-05 11:18:53.175252",
     "instagram": {
-      "media_id": "18655241242004153",
+      "media_id": "18111948314219055",
       "username": "onva.voirquoi"
     },
     "facebook": {
-      "video_id": "2322420215219322",
+      "video_id": "3684884191670548",
       "status": "ready"
+    },
+    "replaced": {
+      "facebook": "à supprimer à la main (2322420215219322)",
+      "instagram": "à supprimer à la main (18655241242004153)"
     }
   },
   "1000021740": {
