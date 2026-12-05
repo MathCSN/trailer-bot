@@ -1252,15 +1252,19 @@
   "1000021740": {
     "title": "Behemoth!",
     "cmedia": "20646372",
-    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-11-29_.mp4",
-    "date": "2026-11-29 16:08:33.599775",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-05_behemoth.mp4",
+    "date": "2026-12-05 12:05:59.265685",
     "instagram": {
-      "media_id": "18172881007486318",
+      "media_id": "18140020924679595",
       "username": "onva.voirquoi"
     },
     "facebook": {
-      "video_id": "1148753274182131",
+      "video_id": "1646510637226415",
       "status": "ready"
+    },
+    "replaced": {
+      "facebook": "à supprimer à la main (1148753274182131)",
+      "instagram": "à supprimer à la main (18172881007486318)"
     }
   },
   "302095": {
