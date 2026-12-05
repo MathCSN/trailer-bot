@@ -1198,18 +1198,19 @@
   "1000031164": {
     "title": "Fatherland",
     "cmedia": "20638544",
-    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-11-27_.mp4",
-    "date": "2026-11-27 02:07:01.770046",
-    "tiktok": {
-      "error": "TikTok refuse de renouveler la clé (Refresh token is invalid or expired.) : refaire la connexion via https://mathcsn.github.io/trailer-bot/connect.html puis le workflow « connexion TikTok »"
-    },
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-05_fatherland.mp4",
+    "date": "2026-12-05 09:51:43.756397",
     "instagram": {
-      "media_id": "18219598765357442",
+      "media_id": "18108590804013368",
       "username": "onva.voirquoi"
     },
     "facebook": {
-      "video_id": "1097220626703769",
+      "video_id": "2221018705960715",
       "status": "ready"
+    },
+    "replaced": {
+      "facebook": "à supprimer à la main (1097220626703769)",
+      "instagram": "à supprimer à la main (18219598765357442)"
     }
   },
   "1000044518": {
