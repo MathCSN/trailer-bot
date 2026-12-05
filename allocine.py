@@ -149,8 +149,23 @@ def film(cfilm):
             d = json.loads(m.group(1))
         except json.JSONDecodeError:
             continue
-        if d.get("@type") == "Movie":
-            ld = d
+        # depuis fin novembre 2026, AlloCiné range tout dans un « @graph » où les personnes sont des renvois
+        # par « @id » : on retrouve le nœud Movie et on remplace chaque renvoi par la fiche complète
+        nodes = d.get("@graph", [d]) if isinstance(d, dict) else d
+        by_id = {n["@id"]: n for n in nodes if isinstance(n, dict) and n.get("@id")}
+
+        def resolve(v, depth=0):
+            if isinstance(v, list):
+                return [resolve(x, depth) for x in v]
+            if isinstance(v, dict):
+                if depth < 3 and set(v) == {"@id"} and v["@id"] in by_id:
+                    return resolve(by_id[v["@id"]], depth + 1)
+                return {k: resolve(x, depth + 1) for k, x in v.items()} if depth < 3 else v
+            return v
+
+        movie = next((n for n in nodes if isinstance(n, dict) and n.get("@type") == "Movie"), None)
+        if movie:
+            ld = resolve(movie)
             break
 
     body = _text(s[s.find("<body"):])
@@ -210,6 +225,8 @@ def film(cfilm):
         "stills": stills,
         "url": f"{BASE}/film/fichefilm_gen_cfilm={cfilm}.html",
     }
+    if not info["title"]:  # page illisible : on s'arrête plutôt que de publier une vidéo sans titre
+        raise RuntimeError(f"fiche AlloCiné {cfilm} illisible (titre introuvable) : AlloCiné a sans doute changé sa page")
     return info
 
 
