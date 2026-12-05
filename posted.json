@@ -1324,15 +1324,19 @@
   "1000027191": {
     "title": "Maatrubhumi",
     "cmedia": "20647532",
-    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-04_.mp4",
-    "date": "2026-12-04 07:29:45.833125",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-05_maatrubhumi.mp4",
+    "date": "2026-12-05 15:13:58.791412",
     "instagram": {
-      "media_id": "18104273279668097",
+      "media_id": "17877153603639651",
       "username": "onva.voirquoi"
     },
     "facebook": {
-      "video_id": "1033995753119390",
+      "video_id": "3422538854615978",
       "status": "ready"
+    },
+    "replaced": {
+      "facebook": "à supprimer à la main (1033995753119390)",
+      "instagram": "à supprimer à la main (18104273279668097)"
     }
   },
   "1000047975": {
