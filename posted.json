@@ -1270,15 +1270,19 @@
   "302095": {
     "title": "Du fioul dans les artères",
     "cmedia": "20645488",
-    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-11-30_.mp4",
-    "date": "2026-11-30 20:01:56.924506",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-05_du-fioul-dans-les-arteres.mp4",
+    "date": "2026-12-05 12:51:22.762263",
     "instagram": {
-      "media_id": "18111524849627916",
+      "media_id": "18383663995300632",
       "username": "onva.voirquoi"
     },
     "facebook": {
-      "video_id": "1463909576809031",
+      "video_id": "1712065647383057",
       "status": "ready"
+    },
+    "replaced": {
+      "facebook": "à supprimer à la main (1463909576809031)",
+      "instagram": "à supprimer à la main (18111524849627916)"
     }
   },
   "312651": {
