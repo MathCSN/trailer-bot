@@ -1360,15 +1360,19 @@
   "1000018371": {
     "title": "Changer l'eau des fleurs",
     "cmedia": "20647424",
-    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-05_.mp4",
-    "date": "2026-12-05 01:40:06.737644",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-05_changer-l-eau-des-fleurs.mp4",
+    "date": "2026-12-05 16:34:27.835419",
     "instagram": {
-      "media_id": "18029799377931581",
+      "media_id": "18188837077422455",
       "username": "onva.voirquoi"
     },
     "facebook": {
-      "video_id": "1174082282146213",
+      "video_id": "2356335501607283",
       "status": "ready"
+    },
+    "replaced": {
+      "facebook": "à supprimer à la main (1174082282146213)",
+      "instagram": "à supprimer à la main (18029799377931581)"
     }
   }
 }
