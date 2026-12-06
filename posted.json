@@ -1430,5 +1430,19 @@
       "video_id": "1715948200065234",
       "status": "ready"
     }
+  },
+  "1000054539": {
+    "title": "Confluence",
+    "cmedia": "20647352",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-06_confluence.mp4",
+    "date": "2026-12-06 23:29:12.678116",
+    "instagram": {
+      "media_id": "17897736615436993",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1418498497158340",
+      "status": "ready"
+    }
   }
 }
