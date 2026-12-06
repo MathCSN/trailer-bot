@@ -1374,5 +1374,19 @@
       "facebook": "à supprimer à la main (1174082282146213)",
       "instagram": "à supprimer à la main (18029799377931581)"
     }
+  },
+  "1000054484": {
+    "title": "Le Pape en France, au cœur d'un voyage historique",
+    "cmedia": "20646892",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-06_le-pape-en-france-au-cur-d-un-voyage-historique.mp4",
+    "date": "2026-12-06 00:22:01.455574",
+    "instagram": {
+      "media_id": "17981845353156590",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "2462828904529717",
+      "status": "ready"
+    }
   }
 }
