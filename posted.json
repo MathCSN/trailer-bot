@@ -1402,5 +1402,19 @@
       "video_id": "1220171667081198",
       "status": "ready"
     }
+  },
+  "296439": {
+    "title": "Wildwood la prophétie de la forêt",
+    "cmedia": "20641582",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-06_wildwood-la-prophetie-de-la-foret.mp4",
+    "date": "2026-12-06 13:09:56.295354",
+    "instagram": {
+      "media_id": "17952183243067823",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "3340244263029704",
+      "status": "ready"
+    }
   }
 }
