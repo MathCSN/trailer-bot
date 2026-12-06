@@ -1416,5 +1416,19 @@
       "video_id": "3340244263029704",
       "status": "ready"
     }
+  },
+  "204864": {
+    "title": "Le Chat chapeauté",
+    "cmedia": "20623334",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-06_le-chat-chapeaute.mp4",
+    "date": "2026-12-06 19:58:39.102779",
+    "instagram": {
+      "media_id": "18477861364138406",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1715948200065234",
+      "status": "ready"
+    }
   }
 }
