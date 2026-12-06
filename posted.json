@@ -1388,5 +1388,19 @@
       "video_id": "2462828904529717",
       "status": "ready"
     }
+  },
+  "1000033622": {
+    "title": "Mariage au goût d'orange",
+    "cmedia": "20646452",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-06_mariage-au-gout-d-orange.mp4",
+    "date": "2026-12-06 07:07:43.615203",
+    "instagram": {
+      "media_id": "17893934526620734",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1220171667081198",
+      "status": "ready"
+    }
   }
 }
