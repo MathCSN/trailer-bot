@@ -1472,5 +1472,19 @@
       "video_id": "1497471929019515",
       "status": "ready"
     }
+  },
+  "1000044048": {
+    "title": "Barça Zou",
+    "cmedia": "20646678",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-07_barca-zou.mp4",
+    "date": "2026-12-07 19:12:08.566720",
+    "instagram": {
+      "media_id": "18352680616280207",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1169617099053414",
+      "status": "ready"
+    }
   }
 }
