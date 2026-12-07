@@ -1444,5 +1444,19 @@
       "video_id": "1418498497158340",
       "status": "ready"
     }
+  },
+  "1000012486": {
+    "title": "Nina Roza",
+    "cmedia": "20644237",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-07_nina-roza.mp4",
+    "date": "2026-12-07 07:07:06.239821",
+    "instagram": {
+      "media_id": "18013113302781504",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1904090163918901",
+      "status": "ready"
+    }
   }
 }
