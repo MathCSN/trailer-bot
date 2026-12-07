@@ -1458,5 +1458,19 @@
       "video_id": "1904090163918901",
       "status": "ready"
     }
+  },
+  "1000014226": {
+    "title": "Everybody Digs Bill Evans",
+    "cmedia": "20643780",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-07_everybody-digs-bill-evans.mp4",
+    "date": "2026-12-07 13:06:23.799072",
+    "instagram": {
+      "media_id": "18402003154207008",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1497471929019515",
+      "status": "ready"
+    }
   }
 }
