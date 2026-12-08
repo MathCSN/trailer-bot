@@ -1514,5 +1514,19 @@
       "video_id": "1873119790531579",
       "status": "ready"
     }
+  },
+  "1000046828": {
+    "title": "Tanger blues",
+    "cmedia": "20643698",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-08_tanger-blues.mp4",
+    "date": "2026-12-08 15:07:50.274872",
+    "instagram": {
+      "media_id": "18084311216438353",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1878919413123077",
+      "status": "ready"
+    }
   }
 }
