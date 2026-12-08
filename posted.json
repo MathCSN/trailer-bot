@@ -1528,5 +1528,19 @@
       "video_id": "1878919413123077",
       "status": "ready"
     }
+  },
+  "1000051781": {
+    "title": "Trop chaud ! Le combat des Aînées pour le climat",
+    "cmedia": "20643574",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-08_trop-chaud-le-combat-des-ainees-pour-le-climat.mp4",
+    "date": "2026-12-08 19:06:58.212748",
+    "instagram": {
+      "media_id": "18133783540860446",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1739301284286793",
+      "status": "ready"
+    }
   }
 }
