@@ -1486,5 +1486,19 @@
       "video_id": "1169617099053414",
       "status": "ready"
     }
+  },
+  "1000043825": {
+    "title": "Viendra la révolution",
+    "cmedia": "20645160",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-08_viendra-la-revolution.mp4",
+    "date": "2026-12-08 07:04:43.979321",
+    "instagram": {
+      "media_id": "18135586576685605",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1172994711866073",
+      "status": "ready"
+    }
   }
 }
