@@ -1500,5 +1500,19 @@
       "video_id": "1172994711866073",
       "status": "ready"
     }
+  },
+  "1000016226": {
+    "title": "Hot Spot",
+    "cmedia": "20639529",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-08_hot-spot.mp4",
+    "date": "2026-12-08 11:03:57.472079",
+    "instagram": {
+      "media_id": "18125050783944436",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1873119790531579",
+      "status": "ready"
+    }
   }
 }
