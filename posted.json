@@ -1542,5 +1542,19 @@
       "video_id": "1739301284286793",
       "status": "ready"
     }
+  },
+  "1000025551": {
+    "title": "I'm Still Kind of a Daydreamer",
+    "cmedia": "20638540",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-09_i-m-still-kind-of-a-daydreamer.mp4",
+    "date": "2026-12-09 19:04:07.663401",
+    "instagram": {
+      "media_id": "18224207701347702",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1720731512974569",
+      "status": "ready"
+    }
   }
 }
