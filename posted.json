@@ -1556,5 +1556,19 @@
       "video_id": "1720731512974569",
       "status": "ready"
     }
+  },
+  "324508": {
+    "title": "Dune : Troisième partie",
+    "cmedia": "20646154",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-10_dune-troisieme-partie.mp4",
+    "date": "2026-12-10 07:09:38.530670",
+    "instagram": {
+      "media_id": "17944719876399261",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1853327812649235",
+      "status": "ready"
+    }
   }
 }
