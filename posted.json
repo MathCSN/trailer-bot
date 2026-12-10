@@ -1570,5 +1570,19 @@
       "video_id": "1853327812649235",
       "status": "ready"
     }
+  },
+  "269068": {
+    "title": "Avengers: Doomsday",
+    "cmedia": "20640973",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-10_avengers-doomsday.mp4",
+    "date": "2026-12-10 19:11:12.782108",
+    "instagram": {
+      "media_id": "18154703656520785",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1195067446436454",
+      "status": "ready"
+    }
   }
 }
