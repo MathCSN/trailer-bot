@@ -1598,5 +1598,19 @@
       "video_id": "1384369927001586",
       "status": "ready"
     }
+  },
+  "1000024810": {
+    "title": "La Bola Negra",
+    "cmedia": "20640854",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-11_la-bola-negra.mp4",
+    "date": "2026-12-11 13:08:26.970528",
+    "instagram": {
+      "media_id": "17963269923255256",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1868443877719234",
+      "status": "ready"
+    }
   }
 }
