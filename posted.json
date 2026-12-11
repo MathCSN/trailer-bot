@@ -1584,5 +1584,19 @@
       "video_id": "1195067446436454",
       "status": "ready"
     }
+  },
+  "1000056086": {
+    "title": "Godzilla Minus Zero/Minus Color",
+    "cmedia": "20647893",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-11_godzilla-minus-zero-minus-color.mp4",
+    "date": "2026-12-11 00:24:07.008229",
+    "instagram": {
+      "media_id": "18165690805441115",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1384369927001586",
+      "status": "ready"
+    }
   }
 }
