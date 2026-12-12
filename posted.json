@@ -1626,5 +1626,19 @@
       "video_id": "1689429072925867",
       "status": "ready"
     }
+  },
+  "275256": {
+    "title": "Léo, le chant des océans",
+    "cmedia": "20644762",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-12_leo-le-chant-des-oceans.mp4",
+    "date": "2026-12-12 19:06:18.494253",
+    "instagram": {
+      "media_id": "18135914236704169",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1744304320543214",
+      "status": "ready"
+    }
   }
 }
