@@ -1612,5 +1612,19 @@
       "video_id": "1868443877719234",
       "status": "ready"
     }
+  },
+  "1000022460": {
+    "title": "Je vois des immeubles tomber comme la foudre",
+    "cmedia": "20647184",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-12_je-vois-des-immeubles-tomber-comme-la-foudre.mp4",
+    "date": "2026-12-12 07:07:18.641622",
+    "instagram": {
+      "media_id": "18134796430838266",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1689429072925867",
+      "status": "ready"
+    }
   }
 }
