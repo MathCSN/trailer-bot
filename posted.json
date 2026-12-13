@@ -1640,5 +1640,19 @@
       "video_id": "1744304320543214",
       "status": "ready"
     }
+  },
+  "319971": {
+    "title": "Carmen, l’oiseau rebelle",
+    "cmedia": "20645742",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-13_carmen-loiseau-rebelle.mp4",
+    "date": "2026-12-13 07:05:36.117833",
+    "instagram": {
+      "media_id": "17948260101392090",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "2096448497712141",
+      "status": "ready"
+    }
   }
 }
