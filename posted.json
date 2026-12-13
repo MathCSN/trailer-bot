@@ -1654,5 +1654,19 @@
       "video_id": "2096448497712141",
       "status": "ready"
     }
+  },
+  "1000047461": {
+    "title": "Route Algéricaine",
+    "cmedia": "20646810",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-13_route-algericaine.mp4",
+    "date": "2026-12-13 19:07:11.825912",
+    "instagram": {
+      "media_id": "18113792857918053",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1195267633243515",
+      "status": "ready"
+    }
   }
 }
