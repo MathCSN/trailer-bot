@@ -1682,5 +1682,19 @@
       "video_id": "1642893443626119",
       "status": "ready"
     }
+  },
+  "309190": {
+    "title": "Six mois dans la maison rose et bleue",
+    "cmedia": "20644452",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-14_six-mois-dans-la-maison-rose-et-bleue.mp4",
+    "date": "2026-12-14 17:05:55.406801",
+    "instagram": {
+      "media_id": "17998392549098178",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "2373473343505335",
+      "status": "ready"
+    }
   }
 }
