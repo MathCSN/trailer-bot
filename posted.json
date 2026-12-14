@@ -1668,5 +1668,19 @@
       "video_id": "1195267633243515",
       "status": "ready"
     }
+  },
+  "1000050663": {
+    "title": "Le Facteur Humain",
+    "cmedia": "20647826",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-14_le-facteur-humain.mp4",
+    "date": "2026-12-14 07:06:09.437679",
+    "instagram": {
+      "media_id": "18122154400812742",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1642893443626119",
+      "status": "ready"
+    }
   }
 }
