@@ -1710,5 +1710,19 @@
       "video_id": "1155108850649633",
       "status": "ready"
     }
+  },
+  "1000053016": {
+    "title": "Là où l'herbe est plus verte",
+    "cmedia": "20645835",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-15_la-ou-l-herbe-est-plus-verte.mp4",
+    "date": "2026-12-15 15:31:57.956893",
+    "instagram": {
+      "media_id": "18120444533015992",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1680893406837746",
+      "status": "ready"
+    }
   }
 }
