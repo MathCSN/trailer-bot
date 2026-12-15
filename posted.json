@@ -1696,5 +1696,19 @@
       "video_id": "2373473343505335",
       "status": "ready"
     }
+  },
+  "1000028361": {
+    "title": "Classe Libre",
+    "cmedia": "20644136",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-15_classe-libre.mp4",
+    "date": "2026-12-15 07:05:32.601738",
+    "instagram": {
+      "media_id": "18002729100048217",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1155108850649633",
+      "status": "ready"
+    }
   }
 }
