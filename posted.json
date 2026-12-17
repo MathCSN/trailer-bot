@@ -1724,5 +1724,19 @@
       "video_id": "1680893406837746",
       "status": "ready"
     }
+  },
+  "1000002678": {
+    "title": "I Play Rocky",
+    "cmedia": "20640776",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-17_i-play-rocky.mp4",
+    "date": "2026-12-17 07:10:14.440737",
+    "instagram": {
+      "media_id": "18006950178013807",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1483919329800782",
+      "status": "ready"
+    }
   }
 }
