@@ -1752,5 +1752,19 @@
       "video_id": "1176360228134963",
       "status": "ready"
     }
+  },
+  "274111": {
+    "title": "Jumanji : Bienvenue dans notre monde",
+    "cmedia": "20641503",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-18_jumanji-bienvenue-dans-notre-monde.mp4",
+    "date": "2026-12-18 21:08:44.610968",
+    "instagram": {
+      "media_id": "18121954187005476",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "3704842989667680",
+      "status": "ready"
+    }
   }
 }
