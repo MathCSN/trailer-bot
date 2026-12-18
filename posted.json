@@ -1738,5 +1738,19 @@
       "video_id": "1483919329800782",
       "status": "ready"
     }
+  },
+  "1000004507": {
+    "title": "Angry Birds - La grande envolée",
+    "cmedia": "20640010",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-18_angry-birds-la-grande-envolee.mp4",
+    "date": "2026-12-18 07:07:14.451490",
+    "instagram": {
+      "media_id": "18616326877068284",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1176360228134963",
+      "status": "ready"
+    }
   }
 }
