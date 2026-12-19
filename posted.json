@@ -1766,5 +1766,19 @@
       "video_id": "3704842989667680",
       "status": "ready"
     }
+  },
+  "1000017272": {
+    "title": "Roma Elastica",
+    "cmedia": "20647685",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-19_roma-elastica.mp4",
+    "date": "2026-12-19 11:06:39.816415",
+    "instagram": {
+      "media_id": "18083601680734989",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1208900938260279",
+      "status": "ready"
+    }
   }
 }
