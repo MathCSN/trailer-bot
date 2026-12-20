@@ -1780,5 +1780,19 @@
       "video_id": "1208900938260279",
       "status": "ready"
     }
+  },
+  "324671": {
+    "title": "Le Procès",
+    "cmedia": "20646262",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-20_le-proces.mp4",
+    "date": "2026-12-20 07:07:16.534471",
+    "instagram": {
+      "media_id": "17964076545015870",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1173687358584507",
+      "status": "ready"
+    }
   }
 }
