@@ -1794,5 +1794,19 @@
       "video_id": "1173687358584507",
       "status": "ready"
     }
+  },
+  "1000023667": {
+    "title": "The Baltimorons - Noël à Baltimore",
+    "cmedia": "20625882",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-20_the-baltimorons-noel-a-baltimore.mp4",
+    "date": "2026-12-20 19:32:52.653473",
+    "instagram": {
+      "media_id": "17985590832136208",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1517305590531571",
+      "status": "ready"
+    }
   }
 }
