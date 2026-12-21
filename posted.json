@@ -1808,5 +1808,19 @@
       "video_id": "1517305590531571",
       "status": "ready"
     }
+  },
+  "1000039482": {
+    "title": "The Education Of Jane Cumming",
+    "cmedia": "20645967",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-21_the-education-of-jane-cumming.mp4",
+    "date": "2026-12-21 09:05:21.826866",
+    "instagram": {
+      "media_id": "18111651107335471",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1941530537218454",
+      "status": "ready"
+    }
   }
 }
