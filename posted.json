@@ -1822,5 +1822,19 @@
       "video_id": "1941530537218454",
       "status": "ready"
     }
+  },
+  "1000016431": {
+    "title": "Solo Mamma",
+    "cmedia": "20643245",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-22_solo-mamma.mp4",
+    "date": "2026-12-22 07:06:01.959854",
+    "instagram": {
+      "media_id": "17944005327407337",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "2280930989436432",
+      "status": "ready"
+    }
   }
 }
