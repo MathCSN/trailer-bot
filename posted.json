@@ -1836,5 +1836,19 @@
       "video_id": "2280930989436432",
       "status": "ready"
     }
+  },
+  "326180": {
+    "title": "Les Carnets d'Ozu",
+    "cmedia": "20647825",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-22_les-carnets-d-ozu.mp4",
+    "date": "2026-12-22 17:07:09.666091",
+    "instagram": {
+      "media_id": "17933960685182239",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1200723619302431",
+      "status": "ready"
+    }
   }
 }
