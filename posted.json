@@ -1864,5 +1864,19 @@
       "video_id": "2229974907897505",
       "status": "ready"
     }
+  },
+  "1000022811": {
+    "title": "The Last Pickpocket in New York",
+    "cmedia": "20641911",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-24_the-last-pickpocket-in-new-york.mp4",
+    "date": "2026-12-24 21:07:06.647160",
+    "instagram": {
+      "media_id": "18106135478410158",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1888636662259685",
+      "status": "ready"
+    }
   }
 }
