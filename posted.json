@@ -1878,5 +1878,19 @@
       "video_id": "1888636662259685",
       "status": "ready"
     }
+  },
+  "1000031926": {
+    "title": "Avis de tempête",
+    "cmedia": "20646920",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-25_avis-de-tempete.mp4",
+    "date": "2026-12-25 11:04:50.013068",
+    "instagram": {
+      "media_id": "18113650610315110",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "2365082474253562",
+      "status": "ready"
+    }
   }
 }
