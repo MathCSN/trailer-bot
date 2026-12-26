@@ -1892,5 +1892,19 @@
       "video_id": "2365082474253562",
       "status": "ready"
     }
+  },
+  "1000026193": {
+    "title": "Les Cœurs affamés",
+    "cmedia": "20647958",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-26_les-curs-affames.mp4",
+    "date": "2026-12-26 07:05:42.531043",
+    "instagram": {
+      "media_id": "18206190613376344",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1213268908048804",
+      "status": "ready"
+    }
   }
 }
