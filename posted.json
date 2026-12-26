@@ -1906,5 +1906,19 @@
       "video_id": "1213268908048804",
       "status": "ready"
     }
+  },
+  "1000036227": {
+    "title": "L’Homme qui s’envola",
+    "cmedia": "20646591",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-26_lhomme-qui-senvola.mp4",
+    "date": "2026-12-26 19:05:12.929899",
+    "instagram": {
+      "media_id": "18082151354451238",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1656207329584168",
+      "status": "ready"
+    }
   }
 }
