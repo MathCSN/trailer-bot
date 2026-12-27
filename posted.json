@@ -1920,5 +1920,19 @@
       "video_id": "1656207329584168",
       "status": "ready"
     }
+  },
+  "1000048761": {
+    "title": "Les Filles d'Abraham",
+    "cmedia": "20642607",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-27_les-filles-d-abraham.mp4",
+    "date": "2026-12-27 09:07:03.969100",
+    "instagram": {
+      "media_id": "18127310740944831",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "2288501695429932",
+      "status": "ready"
+    }
   }
 }
