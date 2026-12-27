@@ -1934,5 +1934,19 @@
       "video_id": "2288501695429932",
       "status": "ready"
     }
+  },
+  "1000042575": {
+    "title": "9 Temples vers le ciel",
+    "cmedia": "20647863",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-27_9-temples-vers-le-ciel.mp4",
+    "date": "2026-12-27 21:06:15.662137",
+    "instagram": {
+      "media_id": "18038730377882672",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1227728903258001",
+      "status": "ready"
+    }
   }
 }
