@@ -1948,5 +1948,19 @@
       "video_id": "1227728903258001",
       "status": "ready"
     }
+  },
+  "1000036365": {
+    "title": "Un Monde entre nous",
+    "cmedia": "20648206",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-28_un-monde-entre-nous.mp4",
+    "date": "2026-12-28 11:05:59.989581",
+    "instagram": {
+      "media_id": "18228401896342426",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1490215002588429",
+      "status": "ready"
+    }
   }
 }
