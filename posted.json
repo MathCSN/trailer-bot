@@ -1962,5 +1962,19 @@
       "video_id": "1490215002588429",
       "status": "ready"
     }
+  },
+  "1000022458": {
+    "title": "White Snail",
+    "cmedia": "20642085",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-29_white-snail.mp4",
+    "date": "2026-12-29 07:06:19.689139",
+    "instagram": {
+      "media_id": "17886279408631653",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1819519375783325",
+      "status": "ready"
+    }
   }
 }
