@@ -1990,5 +1990,19 @@
       "video_id": "2218760945667743",
       "status": "ready"
     }
+  },
+  "1000029498": {
+    "title": "Tabloïd",
+    "cmedia": "20643159",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-31_tabloid.mp4",
+    "date": "2026-12-31 07:07:42.240522",
+    "instagram": {
+      "media_id": "18184290928449832",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1632815358864661",
+      "status": "ready"
+    }
   }
 }
