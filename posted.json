@@ -2004,5 +2004,19 @@
       "video_id": "1632815358864661",
       "status": "ready"
     }
+  },
+  "1000018715": {
+    "title": "Werwulf : La Bête Maudite",
+    "cmedia": "20647363",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2026-12-31_werwulf-la-bete-maudite.mp4",
+    "date": "2026-12-31 17:07:50.809550",
+    "instagram": {
+      "media_id": "17974883156964230",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "1752054403234145",
+      "status": "ready"
+    }
   }
 }
