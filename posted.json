@@ -2018,5 +2018,19 @@
       "video_id": "1752054403234145",
       "status": "ready"
     }
+  },
+  "1000035477": {
+    "title": "Le Fils idéal",
+    "cmedia": "20647475",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2027-01-01_le-fils-ideal.mp4",
+    "date": "2027-01-01 07:07:35.476989",
+    "instagram": {
+      "media_id": "18122405558034300",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "2232987467644600",
+      "status": "ready"
+    }
   }
 }
