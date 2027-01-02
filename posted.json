@@ -2046,5 +2046,19 @@
       "video_id": "1867602907796616",
       "status": "ready"
     }
+  },
+  "1000017996": {
+    "title": "Le Joueur",
+    "cmedia": "20647599",
+    "file": "/home/runner/work/trailer-bot/trailer-bot/output/2027-01-02_le-joueur.mp4",
+    "date": "2027-01-02 07:06:07.991311",
+    "instagram": {
+      "media_id": "17928777675225028",
+      "username": "onva.voirquoi"
+    },
+    "facebook": {
+      "video_id": "2088236908471522",
+      "status": "ready"
+    }
   }
 }
